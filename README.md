@@ -1,3 +1,3 @@
-# Love-O-Meter demo
+# Perfect Match Demo
 
-Password-protected simulator. Open the page and enter the password you were given.
+Password-protected. Open the page and enter the password you were given.
